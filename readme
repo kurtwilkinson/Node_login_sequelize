@@ -1,0 +1,4 @@
+npm init -y
+
+npm i express nodemon dotenv jsonwebtoken bcrypt sequelize mysql2
+
